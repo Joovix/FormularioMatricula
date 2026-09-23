@@ -29,7 +29,7 @@ main {
 }
 
 aside {
-  background-color: var(--surface-segundary);
+  background-color: var(--surface-secondary);
   padding: 4rem;
 
   & .aside-container{
@@ -47,7 +47,7 @@ aside {
     margin-bottom: .5rem;
 
     & span {
-      color: var(--text-highlight);
+      color: var(--text-hightlight);
     }
   } 
 }
