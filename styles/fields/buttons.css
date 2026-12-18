@@ -21,8 +21,9 @@ button {
     border: 1px solid var(--text-highlight);
 
     &:hover,
-   &:focus{
-    color: #E43A12;
-    outline: .25rem solid var(--surface-secondary);
+    &:focus{
+      color: #E43A12;
+      outline: .25rem solid var(--surface-secondary);
+    }
   }
 }
